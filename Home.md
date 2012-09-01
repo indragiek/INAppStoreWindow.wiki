@@ -4,3 +4,5 @@
 * [Sonora](http://getsonora.com) by [Indragie Karunaratne](http://github.com/indragiek) & [Tyler Murphy](http://dribbble.com/tdmurphy)
 * [Octopus](http://qualeapps.com/octopus) by [Quale Apps](http://qualeapps.com)
 * [AIM for Mac Preview](http://preview.aim.com/) by [AOL](http://www.aol.com)
+* [GitHub for Mac](http://mac.github.com) by [GitHub](http://github.com)
+* [Cheddar for Mac](https://cheddarapp.com/mac) by [Nothing Magical](http://nothingmagical.com)
