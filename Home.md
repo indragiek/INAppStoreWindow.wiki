@@ -7,3 +7,4 @@
 * [GitHub for Mac](http://mac.github.com) by [GitHub](http://github.com)
 * [Cheddar for Mac](https://cheddarapp.com/mac) by [Nothing Magical](http://nothingmagical.com)
 * [Quickipedia for Mac](http://getquickipedia.com) by [Arvindh Sukumar](http://www.behindtechlines.com)
+* [HyperPDF](http://www.neomobili.com/products/hyperpdf) by [NeoMobili](http://www.neomobili.com|)
