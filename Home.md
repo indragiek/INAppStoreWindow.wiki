@@ -4,7 +4,7 @@
 * [Sonora](http://getsonora.com) by [Indragie Karunaratne](http://github.com/indragiek) & [Tyler Murphy](http://dribbble.com/tdmurphy)
 * [Octopus](http://qualeapps.com/octopus) by [Quale Apps](http://qualeapps.com)
 * [AIM Preview](http://preview.aim.com/) by [AOL](http://www.aol.com)
-* [GitHub](http://mac.github.com) by [GitHub](http://github.com)
+* [GitHub:mac](http://mac.github.com) by [GitHub](http://github.com)
 * [Cheddar](https://cheddarapp.com/mac) by [Nothing Magical](http://nothingmagical.com)
 * [Quickipedia](http://getquickipedia.com) by [Arvindh Sukumar](http://www.behindtechlines.com)
 * [HyperPDF](http://www.neomobili.com/products/hyperpdf) by [NeoMobili](http://www.neomobili.com|)
