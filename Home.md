@@ -12,3 +12,4 @@
 * [Pocket](https://itunes.apple.com/us/app/pocket/id568494494?ls=1&mt=12) by [Read it Later Inc.](http://getpocket.com)
 * [Tokens](http://usetokens.com) by [Padraig Kennedy](http://twitter.com/padraig) and [Oisin Prendiville](http://twitter.com/prendio2)
 * [Coda 2](http://panic.com/coda/) by [Panic, Inc.](http://panic.com)
+* [Hacky](http://www.hackyapp.com/) by [Elias Klughammer](https://github.com/eliaskg)
