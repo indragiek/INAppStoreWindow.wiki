@@ -14,3 +14,4 @@
 * [Coda 2](http://panic.com/coda/) by [Panic, Inc.](http://panic.com)
 * [Hacky](http://www.hackyapp.com/) by [Elias Klughammer](https://github.com/eliaskg)
 * [Wunderlist 2](http://www.6wunderkinder.com/wunderlist) by [6 Wunderkinder GmbH](http://www.6wunderkinder.com)
+* [BugHub](http://bughubapp.com/) By [Randy Luecke](http://twitter.com/me1000)
