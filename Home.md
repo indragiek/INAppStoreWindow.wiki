@@ -16,3 +16,4 @@
 * [Wunderlist 2](http://www.6wunderkinder.com/wunderlist) by [6 Wunderkinder GmbH](http://www.6wunderkinder.com)
 * [BugHub](http://bughubapp.com/) By [Randy Luecke](http://twitter.com/me1000)
 * [Flamingo](http://flamingo.im) By [Indragie Karunaratne](http://indragie.com) and [Christian Dalonzo](http://christiandalonzo.com)
+* [Bee](http://neat.io/bee) By [Basil Shkara](http://twitter.com/basilshkara)
