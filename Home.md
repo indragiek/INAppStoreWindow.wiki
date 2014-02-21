@@ -20,3 +20,4 @@ This is an incomplete list of apps that are using `INAppStoreWindow` in producti
 * [Flamingo](http://flamingo.im) By [Indragie Karunaratne](http://indragie.com) and [Christian Dalonzo](http://christiandalonzo.com)
 * [Bee](http://neat.io/bee) By [Basil Shkara](http://twitter.com/basilshkara)
 * [Singlemizer](http://singlemizerapp.com) by [Konstantin Pavlikhin](http://konstantinpavlikhin.com)
+* [Dash](http://kapeli.com/dash) by [Kapeli](http://kapeli.com)
