@@ -9,6 +9,7 @@ This is an incomplete list of apps that are using `INAppStoreWindow` in producti
 * [Coda 2](http://panic.com/coda/) by [Panic, Inc.](http://panic.com)
 * [Dash](http://kapeli.com/dash) by [Kapeli](http://kapeli.com)
 * [Due](http://www.dueapp.com/mac.html) by Phocus LLP
+* [EOS Inspector](http://eosinspectorapp.com) by [Konstantin Pavlikhin](http://konstantinpavlikhin.com)
 * [Flamingo](http://flamingo.im) By [Indragie Karunaratne](http://indragie.com) and [Christian Dalonzo](http://christiandalonzo.com)
 * [GitHub:mac](http://mac.github.com) by [GitHub](http://github.com)
 * [Hacky](http://www.hackyapp.com/) by [Elias Klughammer](https://github.com/eliaskg)
