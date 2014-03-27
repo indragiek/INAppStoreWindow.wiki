@@ -22,7 +22,7 @@ This is an incomplete list of apps that are using `INAppStoreWindow` in producti
 * [Producteev](http://producteev.com) by [Jive Software](http://www.jivesoftware.com)
 * [Quickipedia](http://getquickipedia.com) by [Arvindh Sukumar](http://www.behindtechlines.com)
 * [Show Pro](http://showprosoftware.com) by [Pixel Perfect](http://showprosoftware.com)
-* [Silverlock](http://silverlockapp.com) by [Petroules Corporation](http://www.petroules.com)
+* [Silverlock](http://silverlockapp.com/?utm_source=github&utm_medium=github&utm_campaign=silverlock) by [Petroules Corporation](http://www.petroules.com/?utm_source=github&utm_medium=github&utm_campaign=silverlock)
 * [Singlemizer](http://singlemizerapp.com) by [Konstantin Pavlikhin](http://konstantinpavlikhin.com)
 * [Sonora](http://getsonora.com) by [Indragie Karunaratne](http://github.com/indragiek) & [Tyler Murphy](http://dribbble.com/tdmurphy)
 * [Tokens](http://usetokens.com) by [Padraig Kennedy](http://twitter.com/padraig) and [Oisin Prendiville](http://twitter.com/prendio2)
