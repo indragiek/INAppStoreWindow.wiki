@@ -25,5 +25,6 @@ This is an incomplete list of apps that are using `INAppStoreWindow` in producti
 * [Silverlock](http://silverlockapp.com/?utm_source=github&utm_medium=github&utm_campaign=silverlock) by [Petroules Corporation](http://www.petroules.com/?utm_source=github&utm_medium=github&utm_campaign=silverlock)
 * [Singlemizer](http://singlemizerapp.com) by [Konstantin Pavlikhin](http://konstantinpavlikhin.com)
 * [Sonora](http://getsonora.com) by [Indragie Karunaratne](http://github.com/indragiek) & [Tyler Murphy](http://dribbble.com/tdmurphy)
+* [Tabular](http://chromaticlabs.com/tabular#mac) by [Chromatic Labs](http://chromaticlabs.com)
 * [Tokens](http://usetokens.com) by [Padraig Kennedy](http://twitter.com/padraig) and [Oisin Prendiville](http://twitter.com/prendio2)
 * [Wunderlist 2](http://www.6wunderkinder.com/wunderlist) by [6 Wunderkinder GmbH](http://www.6wunderkinder.com)
