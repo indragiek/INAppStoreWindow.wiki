@@ -2,8 +2,8 @@
 
 This is an incomplete list of apps that are using `INAppStoreWindow` in production. If your app is not listed here, please feel free to add it!
 
-* [Airmail] (http://www.airmailapp.com) by [Bloop](http://www.bloop.it)
 * [AIM Preview](http://preview.aim.com/) by [AOL](http://www.aol.com)
+* [Airmail] (http://www.airmailapp.com) by [Bloop](http://www.bloop.it)
 * [Bee](http://neat.io/bee) By [Basil Shkara](http://twitter.com/basilshkara)
 * [BugHub](http://bughubapp.com/) By [Randy Luecke](http://twitter.com/me1000)
 * [Cheddar](https://cheddarapp.com/mac) by [Nothing Magical](http://nothingmagical.com)
