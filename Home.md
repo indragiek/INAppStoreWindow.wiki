@@ -28,4 +28,5 @@ This is an incomplete list of apps that are using `INAppStoreWindow` in producti
 * [Sonora](http://getsonora.com) by [Indragie Karunaratne](http://github.com/indragiek) & [Tyler Murphy](http://dribbble.com/tdmurphy)
 * [Tabular](http://chromaticlabs.com/tabular#mac) by [Chromatic Labs](http://chromaticlabs.com)
 * [Tokens](http://usetokens.com) by [Padraig Kennedy](http://twitter.com/padraig) and [Oisin Prendiville](http://twitter.com/prendio2)
+* [VOX](http://coppertino.com/vox) by [Coppertino Inc.](http://coppertino.com/about)
 * [Wunderlist 2](http://www.6wunderkinder.com/wunderlist) by [6 Wunderkinder GmbH](http://www.6wunderkinder.com)
