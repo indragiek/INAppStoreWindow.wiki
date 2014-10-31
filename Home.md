@@ -15,6 +15,7 @@ This is an incomplete list of apps that are using `INAppStoreWindow` in producti
 * [GitHub:mac](http://mac.github.com) by [GitHub](http://github.com)
 * [Hacky](http://www.hackyapp.com/) by [Elias Klughammer](https://github.com/eliaskg)
 * [HyperPDF](http://www.neomobili.com/products/hyperpdf) by [NeoMobili](http://www.neomobili.com|)
+* [iShowU Studio](http://shinywhitebox.com/studio) by [shinywhitebox](http://shinywhitebox.com)
 * [Numi](http://getnumi.info) By [Dmitry Nikolaev](http://twitter.com/blackliteon)
 * [Octopus](http://qualeapps.com/octopus) by [Quale Apps](http://qualeapps.com)
 * [OpenEmu](http://openemu.org/) by [OpenEmu Team](https://github.com/orgs/OpenEmu/members)
