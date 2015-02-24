@@ -12,6 +12,7 @@ This is an incomplete list of apps that are using `INAppStoreWindow` in producti
 * [Dash](http://kapeli.com/dash) by [Kapeli](http://kapeli.com)
 * [Due](http://www.dueapp.com/mac.html) by Phocus LLP
 * [EOS Inspector](http://eosinspectorapp.com) by [Konstantin Pavlikhin](http://konstantinpavlikhin.com)
+* [Erato](http://9muses.se/erato) by [Nine Muses](http://9muses.se)
 * [Flamingo](http://flamingo.im) By [Indragie Karunaratne](http://indragie.com) and [Christian Dalonzo](http://christiandalonzo.com)
 * [GitHub:mac](http://mac.github.com) by [GitHub](http://github.com)
 * [Hacky](http://www.hackyapp.com/) by [Elias Klughammer](https://github.com/eliaskg)
