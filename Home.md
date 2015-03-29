@@ -20,7 +20,7 @@ This is an incomplete list of apps that are using `INAppStoreWindow` in producti
 * [iShowU Studio](http://shinywhitebox.com/studio) by [shinywhitebox](http://shinywhitebox.com)
 * [Numi](http://getnumi.info) By [Dmitry Nikolaev](http://twitter.com/blackliteon)
 * [Octopus](http://qualeapps.com/octopus) by [Quale Apps](http://qualeapps.com)
-* [Oh My Star](http://www.ohmystarapp.com) by [ChenYu Xiao](https://github.com/iiiyu）
+* [Oh My Star](http://www.ohmystarapp.com) by [ChenYu Xiao（萧宸宇）](https://github.com/iiiyu)
 * [OpenEmu](http://openemu.org/) by [OpenEmu Team](https://github.com/orgs/OpenEmu/members)
 * [Parcel](http://parcelapp.net) by Ivan Pavlov
 * [Play by Play](http://playbyplayapp.com) by [David Keegan](https://github.com/InScopeApps)
