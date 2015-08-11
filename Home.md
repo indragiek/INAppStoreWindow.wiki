@@ -22,6 +22,7 @@ This is an incomplete list of apps that are using `INAppStoreWindow` in producti
 * [Octopus](http://qualeapps.com/octopus) by [Quale Apps](http://qualeapps.com)
 * [Oh My Star](http://www.ohmystarapp.com) by [ChenYu Xiao（萧宸宇）](https://github.com/iiiyu)
 * [OpenEmu](http://openemu.org/) by [OpenEmu Team](https://github.com/orgs/OpenEmu/members)
+* [PaperShip](http://www.papershipapp.com) by [Shazino](http://www.shazino.com)
 * [Parcel](http://parcelapp.net) by Ivan Pavlov
 * [Play by Play](http://playbyplayapp.com) by [David Keegan](https://github.com/InScopeApps)
 * [Pocket](https://itunes.apple.com/us/app/pocket/id568494494?ls=1&mt=12) by [Read it Later Inc.](http://getpocket.com)
