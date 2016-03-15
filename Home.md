@@ -14,7 +14,6 @@ This is an incomplete list of apps that are using `INAppStoreWindow` in producti
 * [EOS Inspector](http://eosinspectorapp.com) by [Konstantin Pavlikhin](http://konstantinpavlikhin.com)
 * [Erato](http://9muses.se/erato) by [Nine Muses](http://9muses.se)
 * [Flamingo](http://flamingo.im) By [Indragie Karunaratne](http://indragie.com) and [Christian Dalonzo](http://christiandalonzo.com)
-* [GitHub:mac](http://mac.github.com) by [GitHub](http://github.com)
 * [Hacky](http://www.hackyapp.com/) by [Elias Klughammer](https://github.com/eliaskg)
 * [HammerForMac](http://hammerformac.com) by [Beach](http://beach.io)
 * [HyperPDF](http://www.neomobili.com/products/hyperpdf) by [NeoMobili](http://www.neomobili.com|)
