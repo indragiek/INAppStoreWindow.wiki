@@ -37,4 +37,3 @@ This is an incomplete list of apps that are using `INAppStoreWindow` in producti
 * [Tublme](http://www.tubl.me) by [Raken Studio](http:/www.rakenstudio.com)
 * [VOX](http://coppertino.com/vox) by [Coppertino Inc.](http://coppertino.com)
 * [Wunderlist 3](http://www.6wunderkinder.com/wunderlist) by [6 Wunderkinder GmbH](http://www.6wunderkinder.com)
-* [Zeplin](https://zeplin.io) by [Zeplin](https://zeplin.io)
