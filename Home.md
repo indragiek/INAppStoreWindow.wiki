@@ -19,7 +19,7 @@ This is an incomplete list of apps that are using `INAppStoreWindow` in producti
 * [HyperPDF](http://www.neomobili.com/products/hyperpdf) by [NeoMobili](http://www.neomobili.com|)
 * [iShowU Studio](http://shinywhitebox.com/studio) by [shinywhitebox](http://shinywhitebox.com)
 * [Numi](http://getnumi.info) By [Dmitry Nikolaev](http://twitter.com/blackliteon)
-* [Octopus](http://qualeapps.com/octopus) by [Quale Apps](http://qualeapps.com)
+* [Octopus](http://quale.de/products/octopus) by [Quale Apps](http://quale.de)
 * [Oh My Star](http://www.ohmystarapp.com) by [ChenYu Xiao（萧宸宇）](https://github.com/iiiyu)
 * [OpenEmu](http://openemu.org/) by [OpenEmu Team](https://github.com/orgs/OpenEmu/members)
 * [PaperShip](http://www.papershipapp.com) by [Shazino](http://www.shazino.com)
